@@ -5,7 +5,7 @@ description: When Where Matters. Experience New Zealand's free real-time locatio
 intro_image: "images/TAK-NZ-Usage.png"
 intro_video: "videos/background_video_sequence.mp4"
 intro_image_absolute: false
-intro_image_hide_on_mobile: true
+intro_image_hide_on_mobile: false
 show_call_box: false
 ---
 # When <span style="color:#004499">*Where*</span> Matters.
