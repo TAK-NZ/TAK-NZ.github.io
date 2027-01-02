@@ -11,6 +11,9 @@ _site/
 Gemfile.lock
 **/Gemfile.lock
 
+# Use case videos, downloaded from the use-case-videos release
+videos/use-cases/*.mp4
+
 # Temporary files
 tmp
 .DS_Store

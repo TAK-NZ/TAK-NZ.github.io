@@ -1,6 +1,6 @@
 .main-menu {
   display: none;
-  @include media-breakpoint-up(md) {
+  @include media-breakpoint-up(lg) {
     display: flex;
     align-items: center;
   }
@@ -14,6 +14,7 @@
       a {
         padding: 10px 12px 10px 12px;
         display: inline-block;
+        white-space: nowrap;
         font-weight: normal;
         text-decoration: none;
         color: $primary;
@@ -58,5 +59,15 @@
     margin-right: 8px;
     padding-right: 16px;
     border-right: 1px solid rgba($primary, 0.15);
+  }
+}
+@include media-breakpoint-between(lg, xl) {
+  .header .logo img {
+    width: 250px;
+    height: auto;
+  }
+  .main-menu .main-menu-primary li a {
+    padding-left: 8px;
+    padding-right: 8px;
   }
 }
