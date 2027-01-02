@@ -2,8 +2,8 @@
 title: Team Awareness Kit - Te mōhio o te rōpū
 layout: home
 description: When Where Matters. Experience New Zealand's free real-time location service for emergency responders.
-intro_image: "images/TAK-NZ-Usage.png"
-intro_video: "videos/background_video_sequence.mp4"
+intro_image: "images/hero.jpg"
+intro_video: "videos/hero.mp4"
 intro_image_absolute: false
 intro_image_hide_on_mobile: false
 show_call_box: false
