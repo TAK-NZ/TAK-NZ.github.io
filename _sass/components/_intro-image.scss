@@ -49,6 +49,8 @@
 .intro-video-fallback {
   display: block;
   margin-top: 0;
+  // Keeps the headline off the picture.
+  margin-bottom: 24px;
   border-radius: 6px;
   @include media-breakpoint-up(md) {
     display: none;
