@@ -3,7 +3,6 @@ title: Technology
 layout: story
 permalink: /technology/
 description: How TAK.NZ works, the clients you can use, and the open source platform behind it
-hero: "images/TAK-NZ-Technology.jpg"
 lead: "Every unit, vehicle, aircraft and hazard on one live map, on the device you already carry."
 sections:
   - type: row

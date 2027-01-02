@@ -1,8 +1,8 @@
 .story {
   h2 { font-size: 1.6rem; font-weight: 700; margin-bottom: 0.75rem; }
   p { color: $steel; font-size: 1.1rem; line-height: 1.6; }
-  .story-hero { width: 100%; height: auto; border-radius: 8px; margin-bottom: 2rem; }
-  .story-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 2rem; }
+  .story-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 2rem; }
+  .story-hero { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; }
   .story-lead { font-size: 1.35rem; max-width: 40rem; }
   .story-logo { width: 140px; }
   section { margin-top: 4rem; }
@@ -16,6 +16,9 @@
     .story-row { display: flex; align-items: center; gap: 4rem;
       > div { flex: 1 1 0; min-width: 0; } }
     .story-row-flip { flex-direction: row-reverse; }
+    .story-head { flex-wrap: nowrap; }
+    .story-head > div { flex: 1 1 0; }
+    .story-hero { width: 48%; align-self: center; }
   }
   .story-picture { margin-top: 1rem; }
   .onemap { display: flex; flex-direction: column; align-items: stretch; gap: 1rem; margin-top: 1.5rem; }

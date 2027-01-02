@@ -3,12 +3,12 @@ layout: default
 bodyClass: "page-story"
 ---
 <div class="container story pb-6 pt-6 pt-md-10 pb-md-10">
-  {% if page.hero %}<img class="story-hero" src="{{ page.hero | relative_url }}" alt="{{ page.title }}" />{% endif %}
   <header class="story-head">
     <div>
       <h1 class="title">{{ page.title }}</h1>
       <p class="story-lead">{{ page.lead }}</p>
     </div>
+    {% if page.hero %}<img class="story-hero" src="{{ page.hero | relative_url }}" alt="{{ page.title }}" />{% endif %}
     {% if page.logo %}<img class="story-logo" src="{{ page.logo | relative_url }}" alt="Powered by AWS" />{% endif %}
   </header>
 
