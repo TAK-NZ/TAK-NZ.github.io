@@ -1,27 +1,44 @@
 ---
 title: Security & Privacy
-layout: page
-description: Security, identity, and infrastructure behind New Zealand's emergency services platform
+layout: story
 permalink: /security/
-intro_image: "images/powered-by-aws.png"
+description: Security, identity, and infrastructure behind New Zealand's emergency services platform
+logo: "images/powered-by-aws.png"
+lead: "Your team can trust what it sees, and control who sees it."
+sections:
+  - type: row
+    title: "Hosted in New Zealand"
+    text: "TAK.NZ runs on Amazon Web Services in Auckland. The exception is RELAY: what you ask it is processed in Australia."
+    icon: "images/icons/line/server-2.svg"
+  - type: row
+    title: "Encrypted on the way and at rest"
+    text: "Connections are encrypted, and so are the databases and files where your information is stored."
+    icon: "images/icons/line/lock.svg"
+  - type: row
+    title: "Sign in without weak passwords"
+    text: "Use a passkey, or a password with an authenticator app. If a phone is lost, switch off that one device."
+    image: "images/pages/sign-in.webp"
+    alt: "Sign-in methods: passkey, authenticator app and recovery codes"
+  - type: row
+    title: "You control who sees what"
+    text: "Each organisation manages its own people and devices. Other agencies see your team only on the channels you share with them."
+    image: "images/pages/team-channels.webp"
+    alt: "A team's channels in Team Manager"
+  - type: row
+    title: "Open to inspection"
+    text: "The TAK.NZ platform is open source. We would rather earn your trust than ask for it."
+    icon: "images/icons/line/code.svg"
+    link: "https://github.com/TAK-NZ/"
+    link_text: "See the code"
+  - type: row
+    title: "Your privacy"
+    text: "We handle personal information under the Privacy Act 2020. The app carries no advertising or analytics."
+    icon: "images/icons/line/shield-check.svg"
+    # Restore once the privacy policy is published:
+    # link: "https://app.tak.nz/privacy/"
+    # link_text: "Privacy policy"
+cta:
+  title: "Questions about security?"
+  label: "Contact us"
+  url: "/contact/"
 ---
-
-## Your Information, Protected
-
-Security matters more, not less, in an emergency. TAK.NZ is built so your team can trust what they see and control who sees it.
-
-### Signing In, Made Simple and Safe
-
-You can sign in with a passkey — using your fingerprint, face, or PIN instead of typing a password — or with a password plus a second check, like a code from an authenticator app. Each device you use is set up individually, so if a phone is ever lost, you can switch it off without affecting anyone else's access.
-
-### You Control Who Sees What
-
-Every organisation manages its own people, devices, and access. What your team shares with other agencies is always something you choose — nobody sees your team's internal coordination unless you've decided to share it.
-
-### Open, Not a Black Box
-
-TAK.NZ's technology is fully open source, meaning the systems protecting your information aren't hidden away — they're publicly available for anyone to inspect. We'd rather earn your trust than just ask for it.
-
----
-
-**Questions about security?** [Contact our team](/contact/) to discuss your organisation's specific requirements.

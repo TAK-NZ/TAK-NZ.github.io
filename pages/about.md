@@ -1,33 +1,38 @@
 ---
 title: About
-layout: page
-description: New Zealand's shared situational awareness platform for emergency services and public safety agencies.
+layout: story
 permalink: /about/
-intro_image: "images/TAK-NZ-About.jpg"
-bodyClass: page-about
+description: New Zealand's shared situational awareness platform for emergency services and public safety agencies.
+hero: "images/TAK-NZ-About.jpg"
+lead: "One live map for every agency that turns up."
+sections:
+  - type: onemap
+    title: "Separate radios. One shared map."
+    text: "Each agency tracks its own people. TAK.NZ puts them all on one map, so nobody spends radio time asking who is where."
+    image: "images/pages/one-map.webp"
+    alt: "One map showing fire, ambulance and police responders"
+    agencies:
+      - { name: "Fire", colour: "#E53935" }
+      - { name: "Police", colour: "#1E88E5" }
+      - { name: "Ambulance", colour: "#43A047" }
+  - type: cards
+    cards:
+      - title: "Frontline responders"
+        text: "Fire and Emergency, Police, ambulance, search and rescue and other emergency services see and coordinate with each other every day."
+        colours: ["#E53935", "#1E88E5", "#43A047", "#FB8C00"]
+      - title: "Wider support"
+        text: "In a declared emergency, Civil Defence, welfare agencies and infrastructure operators join the same picture."
+        colours: ["#8E24AA", "#FDD835", "#1A237E", "#6A1B1A"]
+  - type: row
+    title: "Proven overseas, built for Aotearoa"
+    text: "TAK.NZ is built on the same technology as COTAK, one of the most established public safety TAK platforms, and designed with our Pacific neighbours in mind."
+    image: "images/pages/map-desktop.webp"
+    alt: "The TAK.NZ map around Wellington with many live items"
+    link: "/use-cases/"
+    link_text: "See it in action"
+# Sign-up banner, hidden for now. Uncomment to restore:
+# cta:
+#   title: "Open to all New Zealand public safety organisations."
+#   label: "Sign up"
+#   url: "https://team.demo.tak.nz/request-access"
 ---
-
-## Connecting New Zealand's Emergency Responders
-
-When something happens, every agency that turns up usually has its own radios and its own way of tracking its own people. Fire can see fire crews. Police can see police units. But nobody can easily see everyone at once — so time gets spent on the radio just confirming who's where, and hazard updates get relayed verbally or shared as photos that are out of date the moment they're sent.
-
-TAK.NZ (Team Awareness Kit for New Zealand) fixes that by putting every responder on one shared, live map — regardless of agency, regardless of radio network.
-
-### Two Ways to Be Part of It
-
-TAK.NZ works the way a real incident works: some agencies are there for the response itself, others step in as things escalate.
-
-**Frontline responders** — Fire and Emergency, Police, ambulance, search and rescue, and other emergency services get full access to see and coordinate with each other during day-to-day incidents.
-
-**Wider support** — as an incident grows into a larger, declared emergency, other organisations — like Civil Defence, welfare agencies, and infrastructure operators — join the same shared picture to help coordinate the broader response.
-
-Everyone sees exactly what they need for the situation at hand, without extra noise.
-
-### Proven Overseas, Built for Aotearoa
-
-TAK.NZ is built on the same technology as COTAK, one of the most established public safety TAK platforms in the world. New Zealand also has a long-standing role supporting our Pacific neighbours during emergencies, and TAK.NZ is designed with that in mind.
-
----
-
-**Ready to enhance your team's situational awareness?** TAK.NZ is available to all New Zealand public safety organisations.
-

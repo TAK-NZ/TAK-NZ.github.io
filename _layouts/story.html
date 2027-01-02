@@ -1,0 +1,98 @@
+---
+layout: default
+bodyClass: "page-story"
+---
+<div class="container story pb-6 pt-6 pt-md-10 pb-md-10">
+  <header class="story-head">
+    <div>
+      <h1 class="title">{{ page.title }}</h1>
+      <p class="story-lead">{{ page.lead }}</p>
+    </div>
+    {% if page.hero %}<img class="story-hero" src="{{ page.hero | relative_url }}" alt="{{ page.title }}" />{% endif %}
+    {% if page.logo %}<img class="story-logo" src="{{ page.logo | relative_url }}" alt="Powered by AWS" />{% endif %}
+  </header>
+
+  {% for s in page.sections %}
+    {% if s.type == "row" %}
+    <section class="story-row{% cycle '', ' story-row-flip' %}">
+      <div class="story-text">
+        <h2>{{ s.title }}</h2>
+        <p>{{ s.text }}</p>
+        {% if s.link %}<a href="{{ s.link }}">{{ s.link_text }} &rarr;</a>{% endif %}
+      </div>
+      <div class="story-picture">
+        {% if s.icon %}
+        <div class="story-icon"><img src="{{ s.icon | relative_url }}" alt="" /></div>
+        {% elsif s.overlay %}
+        <div class="story-devices">
+          <img class="story-screen" src="{{ s.image | relative_url }}" alt="{{ s.alt }}" />
+          <img class="story-phone" src="{{ s.overlay | relative_url }}" alt="The same map on a phone" />
+        </div>
+        {% else %}
+        <img class="story-{{ s.frame | default: 'screen' }}" src="{{ s.image | relative_url }}" alt="{{ s.alt }}" loading="lazy" />
+        {% endif %}
+      </div>
+    </section>
+    {% elsif s.type == "onemap" %}
+    <section class="story-onemap">
+      <h2>{{ s.title }}</h2>
+      <p>{{ s.text }}</p>
+      <div class="onemap">
+        <ul class="onemap-agencies">
+          {% for a in s.agencies %}<li><span style="background:{{ a.colour }}"></span>{{ a.name }}</li>{% endfor %}
+        </ul>
+        <div class="onemap-arrow" aria-hidden="true">&rarr;</div>
+        <div class="onemap-map"><img src="{{ s.image | relative_url }}" alt="{{ s.alt }}" /></div>
+      </div>
+    </section>
+    {% elsif s.type == "cards" %}
+    <section class="row story-cards">
+      {% for c in s.cards %}
+      <div class="col-12 col-md-6 mb-3">
+        <div class="story-card">
+          <div class="story-dots">{% for d in c.colours %}<span style="background:{{ d }}"></span>{% endfor %}</div>
+          <h2>{{ c.title }}</h2>
+          <p>{{ c.text }}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </section>
+    {% elsif s.type == "colours" %}
+    <section class="story-colours">
+      <h2>{{ s.title }}</h2>
+      <p>{{ s.text }}</p>
+      <ul>
+        {% for c in site.data.team_colours %}<li><span style="background:{{ c.colour }}"></span><div><strong>{{ c.name }}</strong>{{ c.role }}</div></li>{% endfor %}
+      </ul>
+    </section>
+    {% elsif s.type == "tiles" %}
+    <section class="story-tiles">
+      <h2>{{ s.title }}</h2>
+      <div class="row">
+        {% for t in s.tiles %}
+        <div class="col-6 col-lg-3 mb-3">
+          <div class="story-tile">
+            <div class="story-tile-icon"><img src="{{ t.icon | relative_url }}" alt="" /></div>
+            <h3>{{ t.title }}</h3>
+            <p>{{ t.text }}</p>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+    {% elsif s.type == "wide" %}
+    <section class="story-wide">
+      <h2>{{ s.title }}</h2>
+      <p>{{ s.text }}</p>
+      <img class="story-screen" src="{{ s.image | relative_url }}" alt="{{ s.alt }}" />
+    </section>
+    {% endif %}
+  {% endfor %}
+
+  {% if page.cta %}
+  <section class="story-cta">
+    <h2>{{ page.cta.title }}</h2>
+    <a class="button button-primary" href="{{ page.cta.url }}">{{ page.cta.label }}</a>
+  </section>
+  {% endif %}
+</div>

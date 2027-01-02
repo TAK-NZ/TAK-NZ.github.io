@@ -1,0 +1,51 @@
+.story {
+  h2 { font-size: 1.6rem; font-weight: 700; margin-bottom: 0.75rem; }
+  p { color: $steel; font-size: 1.1rem; line-height: 1.6; }
+  .story-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 2rem; }
+  .story-hero { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; }
+  .story-lead { font-size: 1.35rem; max-width: 40rem; }
+  .story-logo { width: 140px; }
+  section { margin-top: 4rem; }
+  .story-screen { width: 100%; height: auto; border-radius: 10px; border: 1px solid rgba($primary, 0.15); box-shadow: 0 12px 30px rgba(0, 20, 50, 0.12); }
+  .story-phone { display: block; margin: 0 auto; max-width: 250px; width: 100%; height: auto; border: 8px solid #10151c; border-radius: 34px; box-shadow: 0 12px 30px rgba(0, 20, 50, 0.2); }
+  .story-icon { display: flex; align-items: center; justify-content: center; height: 220px; border-radius: 12px; background: rgba($primary, 0.05);
+    img { width: 96px; height: 96px; opacity: 0.75; } }
+  .story-devices { position: relative; padding: 0 40px 30px 0;
+    .story-phone { position: absolute; right: 0; bottom: 0; width: 28%; border-width: 5px; border-radius: 18px; } }
+  @include media-breakpoint-up(md) {
+    .story-row { display: flex; align-items: center; gap: 4rem;
+      > div { flex: 1 1 0; min-width: 0; } }
+    .story-row-flip { flex-direction: row-reverse; }
+    .story-head { flex-wrap: nowrap; }
+    .story-head > div { flex: 1 1 0; }
+    .story-hero { width: 48%; align-self: center; }
+  }
+  .story-picture { margin-top: 1rem; }
+  .onemap { display: flex; flex-direction: column; align-items: stretch; gap: 1rem; margin-top: 1.5rem; }
+  .onemap-agencies { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.75rem; justify-content: center;
+    li { display: flex; align-items: center; gap: 0.75rem; padding: 0.9rem 1.25rem; border: 2px dashed rgba($primary, 0.25); border-radius: 10px; font-weight: 700; }
+    span { width: 18px; height: 18px; border-radius: 50%; flex: none; } }
+  .onemap-arrow { font-size: 3rem; color: $primary; text-align: center; transform: rotate(90deg); }
+  .onemap-map { border-radius: 12px; overflow: hidden; box-shadow: 0 12px 30px rgba(0, 20, 50, 0.15);
+    img { display: block; width: 100%; height: auto; } }
+  @include media-breakpoint-up(md) {
+    .onemap { flex-direction: row; align-items: center; }
+    .onemap-agencies { flex: 0 0 230px; }
+    .onemap-arrow { transform: none; }
+    .onemap-map { flex: 1; }
+  }
+  .story-card { height: 100%; padding: 1.75rem; border-radius: 12px; background: rgba($primary, 0.05); }
+  .story-dots { display: flex; gap: 0.4rem; margin-bottom: 1rem;
+    span { width: 22px; height: 22px; border-radius: 50%; border: 2px solid #fff; } }
+  .story-colours ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 0.75rem;
+    li { display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; border: 1px solid rgba($primary, 0.12); border-radius: 10px; font-size: 0.9rem; line-height: 1.3; color: $steel; }
+    strong { display: block; color: $black; }
+    span { width: 30px; height: 30px; border-radius: 50%; flex: none; border: 1px solid rgba(0, 0, 0, 0.15); } }
+  .story-tile { height: 100%; padding: 1.25rem; border: 1px solid rgba($primary, 0.15); border-radius: 12px;
+    h3 { font-size: 1.1rem; font-weight: 700; margin: 0.75rem 0 0.25rem; }
+    p { font-size: 0.95rem; line-height: 1.45; margin: 0; } }
+  .story-tile-icon img { width: 40px; height: 40px; }
+  .story-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding: 2rem; border-radius: 12px; background: $primary-dark;
+    h2 { color: #fff; margin: 0; }
+    .button { background: #fff; color: $primary-dark; } }
+}
