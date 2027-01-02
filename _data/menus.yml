@@ -2,15 +2,18 @@ primary:
   - name: "About"
     url: "/about/"
     weight: 1
+  - name: "Use Cases"
+    url: "/use-cases/"
+    weight: 2
   - name: "Technology"
     url: "/technology/"
-    weight: 2
+    weight: 3
   - name: "Integrations"
     url: "/integrations/"
-    weight: 3
+    weight: 4
   - name: "Security"
     url: "/security/"
-    weight: 4
+    weight: 5
 
 main:
   - name: "Sign Up"
@@ -31,19 +34,23 @@ footer:
     url: "/about/"
     image: "images/icons/circle-info.svg"
     weight: 2
+  - name: "Use Cases"
+    url: "/use-cases/"
+    image: "images/icons/circle-play.svg"
+    weight: 3
   - name: "Technology"
     url: "/technology/"
     image: "images/icons/microchip.svg"
-    weight: 3
+    weight: 4
   - name: "Integrations"
     url: "/integrations/"
     image: "images/icons/puzzle-piece.svg"
-    weight: 4
+    weight: 5
   - name: "Security"
     url: "/security/"
     image: "images/icons/shield-halved.svg"
-    weight: 5
+    weight: 6
   - name: "Contact"
     url: "/contact/"
     image: "images/icons/envelope.svg"
-    weight: 6
+    weight: 7

@@ -1,0 +1,29 @@
+---
+layout: default
+bodyClass: "page-use-cases"
+---
+<div class="container pb-6 pt-6 pt-md-10 pb-md-10">
+  <h1 class="title">{{ page.title }}</h1>
+  {{ content }}
+  {% for case in site.data.use_cases %}
+  <section class="use-case" id="{{ case.id }}">
+    <h2 class="use-case-title">{{ case.title }}</h2>
+    <p class="use-case-summary">{{ case.summary }}</p>
+    <video class="use-case-video" controls preload="none" playsinline poster="{{ case.poster | relative_url }}">
+      <source src="{{ case.video | relative_url }}" type="video/mp4" />
+      <track kind="captions" srclang="en" label="English" src="{{ case.captions | relative_url }}" />
+    </video>
+    <p class="use-case-note">{{ case.note }}</p>
+    <ol class="use-case-steps row">
+      {% for step in case.steps %}
+      <li class="col-12 col-sm-6 col-lg-3">
+        <img src="{{ step.image | relative_url }}" alt="{{ step.alt }}" width="720" height="540" loading="lazy" />
+        <h3>{{ forloop.index }}. {{ step.title }}</h3>
+        <p>{{ step.text }}</p>
+      </li>
+      {% endfor %}
+    </ol>
+    <p class="use-case-note">{{ case.credits }}</p>
+  </section>
+  {% endfor %}
+</div>
